@@ -1,5 +1,35 @@
 [
   {
+    "title": "The Exit Threshold Strategy: Capturing Google Reviews as Customers Walk Out",
+    "slug": "2026-12-06-the-exit-threshold-strategy-capturing-google-reviews-as-customers-walk-out",
+    "category": "In-Store Strategy",
+    "summary": "Discover how strategically placing NFC review triggers right at your exit doors can dramatically boost your conversion rates. This approach catches customers at the exact psychological moment they complete their visit.",
+    "date": "2026-12-06",
+    "sections": [
+      {
+        "heading": "Understanding the Exit Threshold Psychology",
+        "paragraphs": [
+          "When customers finish a transaction and begin walking toward the exit, their cognitive load drops significantly. They are no longer evaluating menu items, waiting for service, or calculating payments; they are simply transitioning out of your physical space.",
+          "This brief window of transition is prime territory for reputation management. By positioning your review call-to-action right at the threshold, you engage them when they have a clear appraisal of their overall experience and a free moment to act."
+        ]
+      },
+      {
+        "heading": "Hardware Placement and Visual Signage",
+        "paragraphs": [
+          "Mounting an NFC review stand or a clean QR code plaque on the door frame or an eye-level exit pillar ensures maximum visibility. The hardware should be positioned so that a departing customer can naturally spot it without breaking their stride.",
+          "Keep the accompanying messaging short, friendly, and action-oriented. A simple phrase like 'Loved your visit? Tap here to leave a quick Google review' works much better than dense instructions that require deliberate reading."
+        ]
+      },
+      {
+        "heading": "Training Staff to Guide the Exit Flow",
+        "paragraphs": [
+          "Frontline employees play a crucial supporting role in the exit threshold strategy. As team members say their final goodbyes—such as 'Have a great rest of your day'—they can casually gesture toward the exit display.",
+          "This verbal signposting bridges the gap between digital tools and human hospitality. When an employee highlights the review station naturally during farewells, scan and tap rates increase exponentially."
+        ]
+      }
+    ]
+  },
+  {
     "title": "The Unbroken Chain: Automating Google Review Requests Through Your POS Integration",
     "slug": "2026-12-05-the-unbroken-chain-automating-google-review-requests-through-your-pos-integration",
     "category": "Automation",
