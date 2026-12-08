@@ -1,5 +1,35 @@
 [
   {
+    "title": "The Receipt QR Strategy: Turning Printed Proof of Purchase into an Instant Review Engine",
+    "slug": "2026-12-08-the-receipt-qr-strategy-turning-printed-proof-of-purchase-into-an-instant-review-engine",
+    "category": "Guide",
+    "summary": "Discover how to strategically utilize the bottom of your physical and digital receipts to drive high-converting Google reviews. This guide covers smart placement, clear call-to-actions, and psychological triggers that turn routine transactions into 5-star ratings.",
+    "date": "2026-12-08",
+    "sections": [
+      {
+        "heading": "Designing the Ideal Receipt QR Placement",
+        "paragraphs": [
+          "Most businesses waste the footer of their receipts with generic return policies or blank white space. By printing a high-contrast QR code directly above the total line, you capture the customer's attention precisely when they are reviewing the transaction details.",
+          "Ensure the QR code is at least one inch by one inch in size so older smartphone cameras can read it instantly without zooming. Pair the graphic with a bold, concise border that frames the code as an interactive element rather than a standard barcode."
+        ]
+      },
+      {
+        "heading": "Crafting High-Converting Call-to-Action Copy",
+        "paragraphs": [
+          "A naked QR code rarely drives scans; it needs a compelling micro-copy prompt to explain the value exchange. Instead of a boring 'Scan to review us,' use action-oriented phrases like 'Help our small team grow with a quick 30-second review.'",
+          "You can also leverage social proof by adding a line such as 'Join over 500 local customers who share their feedback.' This encourages a sense of community participation and boosts scan rates significantly."
+        ]
+      },
+      {
+        "heading": "Connecting Print to Digital Feedback Loops",
+        "paragraphs": [
+          "The secret to a high conversion rate lies in the landing page destination. When a customer scans the receipt QR code, they should be routed directly to your Google review submission form without needing to log in or navigate a menu.",
+          "For digital receipts sent via email or SMS, include a hyperlinked button alongside the QR image. This ensures that whether the customer walks out with paper in hand or checks their inbox later that evening, the path to leaving a review remains entirely frictionless."
+        ]
+      }
+    ]
+  },
+  {
     "title": "The Micro-Moment Mapping Method: Placing NFC Displays Where Satisfaction Peaks",
     "slug": "2026-12-07-the-micro-moment-mapping-method-placing-nfc-displays-where-satisfaction-peaks",
     "category": "Strategy",
