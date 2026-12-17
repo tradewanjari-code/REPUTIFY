@@ -1,5 +1,35 @@
 [
   {
+    "title": "The Field Service Follow-Up: Mastering SMS and NFC Review Sequences for Contractors",
+    "slug": "2026-12-17-the-field-service-follow-up-mastering-sms-and-nfc-review-sequences-for-contractors",
+    "category": "Field Service",
+    "summary": "Discover how home service contractors can combine physical NFC touchpoints at the job site with timed SMS follow-ups to skyrocket local Google reviews. Learn how to train technicians to ask for feedback right when satisfaction peaks.",
+    "date": "2026-12-17",
+    "sections": [
+      {
+        "heading": "Capitalizing on the Post-Repair Euphoria",
+        "paragraphs": [
+          "Homeowners experience a distinct psychological peak the exact moment a frustrating household problem—like a broken AC unit or a leaking pipe—is successfully resolved. This 'repair euphoria' represents your highest conversion window for Google reviews, as gratitude and relief are at their absolute maximum.",
+          "Instead of relying on generic email blasts sent three days later, empower your field technicians to capture this moment on-site. Equipping your team with a sleek, branded NFC review card allows the homeowner to tap their smartphone and open your Google review form in less than two seconds while the technician is still packing up their tools."
+        ]
+      },
+      {
+        "heading": "Bridging Physical Taps with Automated SMS Sequences",
+        "paragraphs": [
+          "Not every customer will complete a review on the spot, even with a seamless NFC tap. For those who get distracted or need time, the field technician should use a mobile CRM app to trigger an instant, personalized SMS review request before leaving the driveway.",
+          "This hybrid approach ensures that physical interaction bridges seamlessly into digital follow-up. If the customer taps the NFC card, the system logs the completion and suppresses further automated reminders, preventing the friction of redundant review requests."
+        ]
+      },
+      {
+        "heading": "Training Technicians Without Awkward Scripts",
+        "paragraphs": [
+          "Frontline technicians often resist asking for reviews because standard corporate scripts feel unnatural or sales-driven. To secure team buy-in, reframe the review request not as a favor to the company, but as a personal endorsement of the technician's hard work and expertise.",
+          "Train your crew to use casual, value-driven phrasing such as, 'If you were happy with today's repair, tapping this card and leaving a quick note helps our local team out tremendously.' Pairing this with internal performance incentives or monthly bonuses for named Google reviews quickly transforms technicians into enthusiastic brand advocates."
+        ]
+      }
+    ]
+  },
+  {
     "title": "The Service-to-Digital Bridge: Deploying NFC Review Prompts on Service Technician Vehicles",
     "slug": "2026-12-16-the-service-to-digital-bridge-deploying-nfc-review-prompts-on-service-technician-vehicles",
     "category": "Field Operations",
