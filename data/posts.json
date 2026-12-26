@@ -1,5 +1,35 @@
 [
   {
+    "title": "The Warranty Window: Turning Post-Installation Support Into Google Review Gold",
+    "slug": "2026-12-26-the-warranty-window-turning-post-installation-support-into-google-review-gold",
+    "category": "Strategy",
+    "summary": "Discover how to leverage product warranties and registration milestones to capture glowing Google reviews when customer satisfaction peaks. This tactical guide outlines how to seamlessly integrate NFC and QR prompts into your post-purchase onboarding sequence.",
+    "date": "2026-12-26",
+    "sections": [
+      {
+        "heading": "Targeting the Warranty Activation Micro-Moment",
+        "paragraphs": [
+          "When customers successfully register a new product or activate an extended warranty, they experience a distinct wave of security and satisfaction. This psychological high point is the ideal window to request feedback, as the transaction feels complete and their investment is protected.",
+          "Instead of treating warranty registration as a dry administrative chore, transform the final confirmation screen or physical registration card into a review gateway. By embedding a direct QR code or an NFC-enabled prompt right where they finish registration, you capture their attention at the exact second they feel most positive about your brand."
+        ]
+      },
+      {
+        "heading": "Designing Physical Warranty Inserts with Smart Tech",
+        "paragraphs": [
+          "For businesses dealing in hardware, appliances, or physical products, the warranty card inside the box is prime real estate. Rather than traditional text-only instructions, upgrade your printed cards to include a pre-configured NFC chip and a scannable QR code.",
+          "Keep the call to action crystal clear and benefit-driven. Use phrasing like 'Tap to activate your 2-year warranty and share your feedback' to align the review process directly with a tangible benefit the customer already cares about."
+        ]
+      },
+      {
+        "heading": "Automating Digital Follow-Ups for Service Warranties",
+        "paragraphs": [
+          "If your business offers service-based warranties—such as HVAC installations, roofing repairs, or automotive upgrades—the digital follow-up is your best tool. Send an automated email or SMS exactly 48 hours after the warranty certificate is issued.",
+          "This message should thank them for choosing your service, provide a digital copy of their warranty guarantee, and feature a one-click review link. Because they know their investment is safely backed by your warranty, they are far more likely to leave a detailed, 5-star review praising your professionalism."
+        ]
+      }
+    ]
+  },
+  {
     "title": "The Estimate Extension: Turning Quote Approvals into Immediate Review Momentum",
     "slug": "2026-12-25-the-estimate-extension-turning-quote-approvals-into-immediate-review-momentum",
     "category": "Guide",
