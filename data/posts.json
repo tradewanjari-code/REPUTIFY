@@ -1,5 +1,35 @@
 [
   {
+    "title": "The Packaging Proof: Driving Google Reviews Through Outbound E-Commerce Inserts",
+    "slug": "2026-12-31-the-packaging-proof-driving-google-reviews-through-outbound-e-commerce-inserts",
+    "category": "Guide",
+    "summary": "Transform your physical product shipments into a high-converting feedback loop using smart, targeted review inserts. Learn how to design minimalist NFC and QR cards that capture customers at the exact moment of unboxing excitement.",
+    "date": "2026-12-31",
+    "sections": [
+      {
+        "heading": "The Psychology of the Unboxing Micro-Moment",
+        "paragraphs": [
+          "When a customer opens an online order, their excitement and brand affinity are at an absolute peak. Traditional email follow-ups often arrive days later when the initial delight has faded and inbox fatigue has set in.",
+          "By placing a tangible NFC and QR review card directly on top of the product, you intercept the customer during this high-dopamine window. A physical card feels deliberate, premium, and personal, drastically increasing the likelihood of immediate action."
+        ]
+      },
+      {
+        "heading": "Designing an Insert That Demands Action",
+        "paragraphs": [
+          "Clutter is the enemy of conversion. Your physical insert should feature a clean, single-minded design that highlights a clear value proposition, such as 'Love your new gear? Tap to tell us.'",
+          "Utilize high-contrast printing, a prominent QR code for older smartphone models, and a clearly marked NFC touch area. Keep the text concise to remove any cognitive friction between holding the card and leaving the review."
+        ]
+      },
+      {
+        "heading": "Combining NFC and QR for Universal Compatibility",
+        "paragraphs": [
+          "While modern smartphones easily read embedded NFC tags, a segment of your customer base will still rely exclusively on camera-based QR code scanning. Your physical insert must seamlessly accommodate both technologies.",
+          "Place the QR code adjacent to the NFC tap icon with a short instruction line. This dual-path approach ensures zero friction regardless of the customer's device type or tech-savviness, maximizing your overall review capture rate."
+        ]
+      }
+    ]
+  },
+  {
     "title": "The Nameplate Nudge: Capturing Google Reviews at the Desk-Side Closing Moment",
     "slug": "2026-12-30-the-nameplate-nudge-capturing-google-reviews-at-the-desk-side-closing-moment",
     "category": "Tactics",
