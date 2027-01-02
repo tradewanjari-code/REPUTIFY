@@ -1,5 +1,35 @@
 [
   {
+    "title": "The Service-Bay Signal: Harnessing Auto Repair and Maintenance Touchpoints for 5-Star Reviews",
+    "slug": "2027-01-02-the-service-bay-signal-harnessing-auto-repair-and-maintenance-touchpoints-for-5-star-reviews",
+    "category": "Field Tactics",
+    "summary": "Discover how auto repair shops and service centers can leverage NFC and QR review touchpoints right at the vehicle handoff moment. Transform high-satisfaction service delivery into a steady stream of authentic Google reviews.",
+    "date": "2027-01-02",
+    "sections": [
+      {
+        "heading": "Targeting the Handoff Micro-Moment",
+        "paragraphs": [
+          "The absolute peak of customer satisfaction in the automotive service industry occurs the exact moment a driver is handed their keys, learns their vehicle is fixed, and realizes the final bill matches the estimate. Traditional text or email follow-ups sent hours later often land while the customer is driving or busy, drastically reducing conversion rates.",
+          "By placing a sleek NFC-enabled review card or QR stand directly on the service advisor's desk or clipping it to the clipboard holding the final invoice, you capture the customer's attention while the positive emotion of a resolved problem is at its absolute highest."
+        ]
+      },
+      {
+        "heading": "Hardware Placement and Staff Execution",
+        "paragraphs": [
+          "Equipping your service advisors requires more than just dropping a plastic stand on the counter. The physical display should feature clear, high-contrast branding alongside a prominent call-to-action such as 'Tap to Rate Your Service Experience'.",
+          "Train your front-line team to make a natural verbal transition during the payment process. A simple phrase like, 'We strive for five-star service every single day—if we hit that mark for you today, would you mind tapping your phone on this stand to leave us a quick Google review?' removes friction and makes leaving feedback feel like a personal favor."
+        ]
+      },
+      {
+        "heading": "Bridging the Physical and Digital Experience",
+        "paragraphs": [
+          "Not every customer will complete the review while standing at the counter, which is why a multi-channel fallback is essential. Program your NFC chips and QR codes to link directly to your Google Business Profile review dialog, bypassing unnecessary landing pages.",
+          "For customers who prefer to look over their invoice at home, include the same QR code dynamically printed on the physical receipt or service summary sheet. This ensures that whether they tap at the desk or scan on the kitchen counter later that evening, the path to leaving a review remains frictionless."
+        ]
+      }
+    ]
+  },
+  {
     "title": "The Packaging Proof: Driving Google Reviews Through Outbound E-Commerce Inserts",
     "slug": "2027-01-01-the-packaging-proof-driving-google-reviews-through-outbound-e-commerce-inserts",
     "category": "Guide",
